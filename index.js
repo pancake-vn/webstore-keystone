@@ -535,5 +535,13 @@ export const COUNTRIES_DATA = Object.freeze([
     iso_alpha_2: 'IT',
     validate: '^(\\+39|39)?3[0-9]{8,9}$',
     postalFormat: '^[0-9]{5}$'
+  },
+  {
+    name: 'Portugal',
+    code: '351',
+    currency: 'EUR',
+    iso_alpha_2: 'PT',
+    validate: '^(\\+351|351)?9[1236][0-9]{7}$',
+    postalFormat: '^[0-9]{4}-[0-9]{3}$'
   }
 ])
